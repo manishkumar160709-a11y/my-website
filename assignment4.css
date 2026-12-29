@@ -1,0 +1,39 @@
+div{
+    cursor: pointer;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    background-color: white;
+    gap: 10px;
+}
+.box{
+    background-color: rgb(31, 121, 185);
+    padding: 10px;
+    border: none;
+    text-align: center;
+    border-radius: 10px;
+    
+    
+}
+.block{
+    display: block;
+    color: red;
+}
+.inline{
+    display: inline;
+}
+.inline-block{
+    display: inline-block;
+    width: 100px;
+}
+.flex-layout{
+    display: flex;
+    gap: 10px;
+    color: yellow;
+}
+.grid-box{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}

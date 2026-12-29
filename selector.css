@@ -1,0 +1,49 @@
+/* universal selector*/
+/*{
+    color:blueviolet;
+}*/
+/* element or type selector*/
+/*div{
+    background-color: chartreuse;
+}
+/* class selector*/
+/*.p{
+    color: blue;
+}
+/* id selector*/
+/*#text{
+    color: royalblue;
+}
+/* group selector*/
+/*strong, em{
+    background-color: green;
+}*/
+/* descendent selector */
+/*div p{
+    color: rgb(50, 14, 182);
+}
+/* child selector (parent selector)*/
+/*ul>li{
+    color: blue;
+}*/
+/* adjuscent selector (onlye applicable for first element after heading) */
+/*h1+p{
+    color: aqua;
+}*/
+/* adjuscent select( applicable for all element after heading) */
+/*h1~p{
+    color: burlywood;*/
+*/
+/* attribute selector */
+/*input[type="text"]{
+    color: blue;
+}*/
+/* pseudo selector */
+h1:hover{
+    color:red;
+}
+p:nth-of-type{
+    color: red;
+}
+
+

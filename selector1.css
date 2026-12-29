@@ -1,0 +1,14 @@
+input[type="text"]{
+    color: blue;
+    
+}
+.abc{
+    border-color: greenyellow;
+}
+/* psuedo selector */
+h1:hover{
+    color: greenyellow;
+}
+p:nth-of-type(3){
+    color: red;
+}

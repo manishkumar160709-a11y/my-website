@@ -1,0 +1,54 @@
+body{
+    background: whitesmoke;
+    color: red;
+    margin: 10px;
+}
+.title{
+    color: blue;
+    font-size: 45px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 1px;
+    margin-top: 2px;
+}
+.paragraph{
+    font-size: 30px;
+    font-weight: 200px;
+    font-family: cursive;
+    color: brown;
+    word-spacing: 2px;
+    text-align: justify;
+}
+.small-text{
+    font-size: 12px;
+    font-style: italic;
+    color: blue;
+}
+.large-text{
+    font-size: 45px;
+    font-weight: bold;
+    text-decoration: dotted;
+    color: yellow;
+}
+.underline-text{
+    text-decoration: underline;
+    color: chartreuse;
+    font-size: 39pxs;
+}
+.line-through-text{
+    text-decoration: line-through;
+}
+.uppercase-text{
+    text-transform: uppercase;
+}
+.letter-spacing{
+    letter-spacing: 3px;
+}
+.word-spacing{
+    word-spacing: 10px;
+}
+.center-text{
+    font-size: 20px;
+    text-shadow: 2px 2px 5px rgb(red green blue / alpha)(11,11,11,13);
+}
